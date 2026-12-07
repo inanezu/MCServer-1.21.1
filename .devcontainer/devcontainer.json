@@ -1,0 +1,12 @@
+{
+  "name": "Minecraft Purpur Server",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "21",
+      "installMaven": "false",
+      "installGradle": "false"
+    }
+  },
+  "postCreateCommand": "sudo apt update && sudo apt install -y screen"
+}

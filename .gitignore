@@ -1,0 +1,12 @@
+server/world/
+server/world_nether/
+server/world_the_end/
+*.zip
+*.tar.gz
+server/logs/
+server/cache/
+server/libraries/
+server/versions/
+server/crash-reports/
+server/plugins/playit-minecraft-plugin/
+server/plugins/.paper-remapped/
